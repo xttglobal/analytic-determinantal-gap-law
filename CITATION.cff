@@ -17,3 +17,14 @@ keywords:
   - "Fredholm determinant"
   - "principal minors"
   - "identifiability"
+preferred-citation:
+  type: unpublished
+  title: "Short-interval gap probabilities at one thinning determine an analytic determinantal process"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.24700078"
+  url: "https://doi.org/10.5281/zenodo.24700078"
+  year: 2026

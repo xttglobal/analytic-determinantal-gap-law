@@ -1,6 +1,6 @@
 # Short-interval gap probabilities at one thinning determine an analytic determinantal process
 
-Paper: *Short-interval gap probabilities at one thinning determine an analytic determinantal process* (link to be added).
+Paper: *Short-interval gap probabilities at one thinning determine an analytic determinantal process* ([doi:10.5281/zenodo.24700078](https://doi.org/10.5281/zenodo.24700078)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 
