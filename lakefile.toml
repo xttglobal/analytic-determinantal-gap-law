@@ -1,0 +1,13 @@
+name = "GapLaw"
+version = "1.0.0"
+defaultTargets = ["GapLaw"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
+
+[[lean_lib]]
+name = "GapLaw"
+roots = ["GapLaw", "Foundations"]
+globs = ["GapLaw", "GapLaw.+", "Foundations.+"]

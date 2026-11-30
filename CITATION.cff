@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Short-interval gap probabilities at one thinning determine an analytic determinantal process: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/analytic-determinantal-gap-law"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-01
+keywords:
+  - "determinantal point process"
+  - "gap probability"
+  - "independent thinning"
+  - "Fredholm determinant"
+  - "principal minors"
+  - "identifiability"
